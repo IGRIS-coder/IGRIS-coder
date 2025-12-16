@@ -1,7 +1,7 @@
 ## Hi there 👋 It's me Pandimurugan 
 
 🎓 Engineering Student | 💻 Tech Learner | 🚀 Future Engineer
-<img align="right" width="470" height="390" src="https://pin.it/5VUHzxI49">
+<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">
 ## 👨‍🎓 About Me
 -  🔭 Here's my [portfolio]()    
 - 🎓 Engineering student (ECE)
